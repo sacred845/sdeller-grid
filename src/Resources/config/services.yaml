@@ -1,0 +1,9 @@
+services:
+    sdeller.grid.factory:
+        class: sdeller\GridBundle\Grid\GridFactory
+        public: true
+    sdeller\GridBundle\Grid\GridFactoryInterface: '@sdeller.grid.factory'
+
+    sdeller\GridBundle\Grid\Reader\AdminReader:
+        class: sdeller\GridBundle\Grid\Reader\AdminReader
+        public: true
